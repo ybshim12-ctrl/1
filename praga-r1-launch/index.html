@@ -16,16 +16,19 @@
         <div class="logo">PRAGA KOREA</div>
         <div class="nav-links">
             <a href="#intro">철학</a>
-            <a href="#specs">스펙</a>
+            <a href="#heritage">헤리티지</a>
+            <a href="#specs">테크놀로지</a>
             <a href="#safety">안전</a>
+            <a href="#racing">레이싱</a>
             <a href="#gallery">갤러리</a>
             <a href="#contact" class="btn-primary">상담 신청</a>
         </div>
+        <div class="mobile-menu-btn">☰</div>
     </nav>
 
     <!-- Hero Section -->
     <header class="hero">
-        <video autoplay muted loop playsinline class="hero-video" poster="assets/img/gallery-1.jpg">
+        <video autoplay muted loop playsinline class="hero-video" poster="assets/img/gallery-new-1.jpg">
             <source src="assets/video/hero.mp4" type="video/mp4">
             당신의 브라우저는 비디오 태그를 지원하지 않습니다.
         </video>
@@ -56,78 +59,161 @@
         </div>
     </section>
 
-    <!-- Specs Section -->
-    <section id="specs" class="specs-section">
+    <!-- Heritage Section -->
+    <section id="heritage" class="heritage-section">
         <div class="container">
-            <div class="specs-grid">
-                <div class="spec-card">
-                    <div class="spec-value">643<span class="unit">KG</span></div>
-                    <div class="spec-label">초경량 차체</div>
-                    <p class="spec-desc">카본 모노코크 바디로 완성된<br>경이로운 무게 대비 출력비.</p>
+            <h2>119 Years of Innovation</h2>
+            <div class="heritage-content">
+                <div class="heritage-text">
+                    <p>
+                        프라가는 100년이 넘는 역사를 가진 브랜드로, 수십만 대의 자동차, 트럭, 버스, 오토바이, 항공기, 군사 및 농업 기계를 설계하고 제작해 왔습니다.
+                        20세기 초, 프라가는 중앙유럽 최대의 자동차 엔지니어링 기업 중 하나로 성장했으며, 체코슬로바키아의 "빅3" 브랜드 중 하나가 되었습니다.
+                    </p>
+                    <p>
+                        오늘날 프라가는 그 혁신의 유산을 이어받아, 타협 없는 성능의 하이퍼카 R1과 Bohema를 통해 전 세계 모터스포츠 팬들을 매료시키고 있습니다.
+                    </p>
                 </div>
-                <div class="spec-card">
-                    <div class="spec-value">365<span class="unit">BHP</span></div>
-                    <div class="spec-label">강력한 퍼포먼스</div>
-                    <p class="spec-desc">R-A Praga T 엔진이 뿜어내는<br>폭발적인 가속력.</p>
+                <div class="heritage-images">
+                    <img src="assets/img/history/old-car.png" alt="Classic Praga Car" class="heritage-img old">
+                    <img src="assets/img/history/new-car.png" alt="Modern Praga Car" class="heritage-img new">
                 </div>
-                <div class="spec-card">
-                    <div class="spec-value">3.0<span class="unit">G</span></div>
-                    <div class="spec-label">다운포스</div>
-                    <p class="spec-desc">코너링의 한계를 넘어서는<br>압도적인 공기역학 설계.</p>
-                </div>
-            </div>
-            <div class="specs-detail">
-                 <p class="maintenance-text">
-                    <strong>저렴한 유지비용 (Low Running Costs)</strong><br>
-                    타이어 소모 감소, 기계적 스트레스 최소화.<br>
-                    경쟁 모델들이 따라올 수 없는 압도적인 경제성으로 더 많은 레이싱을 즐기세요.
-                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Safety Section (Interactive) -->
+    <!-- Partnerships / F1 Section -->
+    <section id="partnerships" class="partnerships-section">
+        <div class="container">
+            <h2>Partnerships on the Track</h2>
+            <div class="partnership-content">
+                <div class="partnership-image">
+                    <img src="assets/img/grosjean.jpg" alt="Romain Grosjean Praga Ambassador">
+                    <span class="caption">Romain Grosjean - F1 / IndyCar Driver & Praga Ambassador</span>
+                </div>
+                <div class="partnership-text">
+                    <h3>F1 기술력과 로맹 그로장의 만남</h3>
+                    <p>
+                        프라가는 F1 팀 엔지니어링 부서와 기술 파트너십을 맺고 있으며, 드라이버 로맹 그로장(Romain Grosjean)과 긴밀히 협력하고 있습니다.
+                        또한 체코의 가장 성공적인 레이싱 드라이버 중 한 명인 요세프 크랄(Josef Král)이 모터스포츠 책임자로 합류했습니다.
+                    </p>
+                    <p>
+                        이러한 협력을 통해 축적된 노하우와 데이터는 프라가의 모든 레이싱 활동에 활용되며, R1의 끊임없는 진화를 이끌어냅니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section (Interactive Table) -->
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <h2>Technical Specification</h2>
+            <p class="section-sub">상세 내용을 확인하려면 항목을 클릭하세요.</p>
+
+            <div class="specs-table-container">
+                <table class="specs-table">
+                    <tbody>
+                        <tr class="spec-row interactive" data-spec="engine">
+                            <th>Engine</th>
+                            <td>R-A Praga T Engine (Click for details)</td>
+                            <td class="icon">+</td>
+                        </tr>
+                        <tr class="spec-row interactive" data-spec="fuel">
+                            <th>Fuel System</th>
+                            <td>Endurance fuel system (Click for details)</td>
+                            <td class="icon">+</td>
+                        </tr>
+                        <tr class="spec-row interactive" data-spec="gearbox">
+                            <th>Gearbox</th>
+                            <td>Hewland JFR six-speed (Click for details)</td>
+                            <td class="icon">+</td>
+                        </tr>
+                        <tr class="spec-row interactive" data-spec="suspension">
+                            <th>Suspension</th>
+                            <td>Bespoke engineered (Click for details)</td>
+                            <td class="icon">+</td>
+                        </tr>
+                        <tr>
+                            <th>Dry Weight</th>
+                            <td colspan="2">643 kg (1418 lb)</td>
+                        </tr>
+                        <tr>
+                            <th>Power</th>
+                            <td colspan="2">365 bhp @ 6900 RPM</td>
+                        </tr>
+                        <tr>
+                            <th>Torque</th>
+                            <td colspan="2">395 Nm @ 3750-6000 RPM</td>
+                        </tr>
+                        <tr>
+                            <th>Dimensions (LxWxH)</th>
+                            <td colspan="2">4130 x 1803 x 978 mm</td>
+                        </tr>
+                         <tr>
+                            <th>Engine Life</th>
+                            <td colspan="2">4500 Km before rebuild (Low Maintenance)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section (Grid) -->
     <section id="safety" class="safety-section">
         <div class="container">
             <h2>Safety Features</h2>
-            <p class="section-desc">세계 최고 수준의 안전성. 마우스를 올려 상세 정보를 확인하세요.</p>
+            <p class="section-sub">이미지를 클릭하여 상세 설명을 확인하세요.</p>
 
-            <div class="safety-interactive">
-                <img src="assets/img/safety-car.png" alt="Praga R1 Safety Structure" class="safety-car-img">
-
-                <!-- Hotspots (Approximate positions, adjusted via CSS) -->
-                <div class="hotspot" style="top: 50%; left: 45%;" data-tooltip="Carbon Monocoque: Zylon 패널과 2세대 카본 모노코크로 운전자를 완벽하게 보호합니다.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
+            <div class="safety-grid">
+                <div class="safety-item" data-safety="monocoque">
+                    <img src="assets/img/safety-car.png" alt="Carbon Monocoque">
+                    <div class="safety-overlay">
+                        <h3>Carbon Monocoque</h3>
+                    </div>
                 </div>
-                <div class="hotspot" style="top: 60%; left: 12%;" data-tooltip="Crash Structures (Front): 고강도 카본 섬유로 제작된 전면 충격 흡수 구조.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
+                <div class="safety-item" data-safety="crash">
+                    <img src="assets/img/gallery-new-1.jpg" alt="Crash Structures"> <!-- Placeholder -->
+                    <div class="safety-overlay">
+                        <h3>Crash Structures</h3>
+                    </div>
                 </div>
-                <div class="hotspot" style="top: 60%; left: 88%;" data-tooltip="Crash Structures (Rear): 후면 충돌 시 충격을 효과적으로 분산시키는 구조.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
+                <div class="safety-item" data-safety="interior">
+                    <img src="assets/img/gallery-new-3.jpg" alt="Interior Safety"> <!-- Placeholder -->
+                    <div class="safety-overlay">
+                        <h3>Interior Safety</h3>
+                    </div>
                 </div>
-                <div class="hotspot" style="top: 55%; left: 55%;" data-tooltip="Fuel Cell & Extinguisher: FIA 승인 폼 충전 연료 전지와 자동 소화 시스템.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
-                </div>
-                <div class="hotspot" style="top: 70%; left: 22%;" data-tooltip="Braking System: AP Racing 4피스톤 캘리퍼와 280mm 디스크의 강력한 제동력.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
-                </div>
-                <div class="hotspot" style="top: 40%; left: 5%;" data-tooltip="Endurance Lighting: 24시간 내구 레이스를 위한 고성능 LED 헤드라이트.">
-                    <div class="dot"></div>
-                    <div class="pulse"></div>
+                <div class="safety-item" data-safety="fuel">
+                    <img src="assets/img/gallery-new-6.jpg" alt="Fuel Cell"> <!-- Placeholder -->
+                    <div class="safety-overlay">
+                        <h3>Fuel Cell</h3>
+                    </div>
                 </div>
             </div>
-             <div class="safety-info-mobile">
-                <!-- Fallback/List for mobile where hover isn't great -->
-                <ul>
-                    <li><strong>Carbon Monocoque:</strong> Zylon 패널과 2세대 카본 모노코크</li>
-                    <li><strong>Crash Structures:</strong> 전/후면 고강도 카본 충격 흡수 구조</li>
-                    <li><strong>Fuel Cell:</strong> FIA 승인 연료 전지 및 자동 소화 시스템</li>
-                </ul>
+        </div>
+    </section>
+
+    <!-- Racing / DNA Section -->
+    <section id="racing" class="racing-section">
+        <div class="container">
+            <h2>#WinningInstinct</h2>
+            <div class="racing-content">
+                <div class="racing-text">
+                    <h3>압도적인 승률, 놀라운 경제성</h3>
+                    <p>
+                        2020년, 프라가 R1은 경쟁이 치열한 Britcar Endurance 시리즈에서 종합 우승을 차지했습니다.
+                        9번의 레이스 중 7번의 우승, 그리고 수많은 폴 포지션과 패스티스트 랩을 기록했습니다.
+                    </p>
+                    <p>
+                        더 놀라운 것은, R1이 훨씬 더 비싸고 유지비가 많이 드는 고가의 차량들을 압도했다는 사실입니다.
+                        타이어 소모가 적고, 기계적 스트레스가 낮아 시즌 내내 유지보수 비용을 획기적으로 절감할 수 있습니다.
+                        <strong>"Low Running Costs"</strong>는 곧 더 많은 레이싱 기회를 의미합니다.
+                    </p>
+                </div>
+                <div class="racing-image">
+                    <img src="assets/img/cup.png" alt="Praga Racing Cup">
+                </div>
             </div>
         </div>
     </section>
@@ -137,14 +223,14 @@
         <div class="container">
             <h2>Gallery</h2>
             <div class="gallery-grid">
-                <div class="gallery-item"><img src="assets/img/gallery-1.jpg" alt="Praga R1 Exterior"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-2.jpg" alt="Praga R1 Track"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-3.jpg" alt="Praga R1 Detail"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-4.jpg" alt="Praga R1 Action"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-5.jpg" alt="Praga R1 Interior"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-6.jpg" alt="Praga R1 Side"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-7.jpg" alt="Praga R1 Wide"></div>
-                <div class="gallery-item"><img src="assets/img/gallery-8.jpg" alt="Praga R1 Rear"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-1.jpg" alt="Praga R1 Exterior"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-2.jpg" alt="Praga R1 Track"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-3.jpg" alt="Praga R1 Detail"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-4.jpg" alt="Praga R1 Action"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-5.jpg" alt="Praga R1 Interior"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-new-6.jpg" alt="Praga R1 Side"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-misc-1.jpg" alt="Praga R1 Wide"></div>
+                <div class="gallery-item"><img src="assets/img/gallery-1.jpg" alt="Praga R1 Legacy"></div>
             </div>
         </div>
     </section>
@@ -199,18 +285,18 @@
         </div>
     </footer>
 
-    <script>
-        // Simple Interaction Script
-        document.addEventListener('DOMContentLoaded', () => {
-            const hotspots = document.querySelectorAll('.hotspot');
+    <!-- Modal for Specs & Safety -->
+    <div id="info-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h3 id="modal-title">Title</h3>
+                <img id="modal-img" src="" alt="Detail Image">
+                <p id="modal-desc">Description goes here.</p>
+            </div>
+        </div>
+    </div>
 
-            hotspots.forEach(hotspot => {
-                hotspot.addEventListener('mouseenter', () => {
-                    // Logic to show tooltip could be handled by CSS mostly,
-                    // but we can add active classes if needed.
-                });
-            });
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>
